@@ -2,6 +2,8 @@
 
 A single-file, offline-capable, interactive setup guide for building and configuring a **PX4 quadcopter** with an **ExpressLRS radio**, **analog FPV video** and **QGroundControl**.
 
+Where things stand and what's next: [`docs/STATUS.md`](docs/STATUS.md). What was done: [`docs/LOG.md`](docs/LOG.md).
+
 Send someone the folder (or just `index.html`) and they open it in a browser. That's the whole install.
 
 ## What the reader gets
